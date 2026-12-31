@@ -329,7 +329,7 @@ composer test
 
 ## Dependencies
 
-- `guzzlehttp/guzzle`: ^6.0|^7.0 (HTTP client)
+- `guzzlehttp/guzzle`: ^7.15.2 (HTTP client)
 - `illuminate/support`: ^10.0|^11.0|^12.0|^13.0 (Laravel framework)
 - `illuminate/notifications`: ^10.0|^11.0|^12.0|^13.0 (Laravel notifications)
 - `mockery/mockery`: ^1.0 (Testing)
